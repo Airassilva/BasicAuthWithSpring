@@ -1,0 +1,10 @@
+### Gerar hash da senha com BCrypt
+POST http://localhost:8080/api/bcrypthash/hash-password
+Content-Type: application/json
+
+"minhaSenhaSegura123"
+
+###
+
+### Verificar se senha combina com hash
+GET http://localhost:8080/api/bcrypthash/verify-password?plainPassword=minhaSenhaSegura123&hashedPassword=PASTE_AQUI_O_HASH_GERADO

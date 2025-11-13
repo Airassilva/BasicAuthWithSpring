@@ -1,0 +1,13 @@
+### Criptografar texto simetricamente (AES)
+POST http://localhost:8080/api/symmetric/encrypt
+Content-Type: application/json
+
+"Texto simples para criptografar"
+
+###
+
+### Descriptografar texto simetricamente (AES)
+POST http://localhost:8080/api/symmetric/decrypt
+Content-Type: application/json
+
+"PASTE_AQUI_O_TEXTO_CRIPTOGRAFADO"

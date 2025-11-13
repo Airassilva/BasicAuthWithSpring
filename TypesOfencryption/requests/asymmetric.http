@@ -1,0 +1,18 @@
+### Obter chave pública (RSA)
+GET http://localhost:8080/api/asymmetric/public-key
+
+###
+
+### Criptografar texto com RSA
+POST http://localhost:8080/api/asymmetric/encrypt
+Content-Type: application/json
+
+"Texto simples para criptografar com RSA"
+
+###
+
+### Descriptografar texto com RSA
+POST http://localhost:8080/api/asymmetric/decrypt
+Content-Type: application/json
+
+"PASTE_AQUI_O_TEXTO_CRIPTOGRAFADO_RSA"
