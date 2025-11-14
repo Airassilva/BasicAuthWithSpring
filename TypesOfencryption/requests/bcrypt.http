@@ -2,9 +2,10 @@
 POST http://localhost:8080/api/bcrypthash/hash-password
 Content-Type: application/json
 
-"minhaSenhaSegura123"
+minhaSenhaSegura123
 
 ###
 
 ### Verificar se senha combina com hash
-GET http://localhost:8080/api/bcrypthash/verify-password?plainPassword=minhaSenhaSegura123&hashedPassword=PASTE_AQUI_O_HASH_GERADO
+GET http://localhost:8080/api/bcrypthash/verify-password?plainPassword=minhaSenhaSegura123&hashedPassword=$2a$10$rl91/xHFL4mJeWV0zizFbOGVTsFqYGLRoW8OrM.BhmfTsAmtA9ooe
+

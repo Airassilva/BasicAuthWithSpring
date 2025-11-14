@@ -2,7 +2,7 @@
 POST http://localhost:8080/api/symmetric/encrypt
 Content-Type: application/json
 
-"Texto simples para criptografar"
+Texto simples para criptografar
 
 ###
 
@@ -10,4 +10,4 @@ Content-Type: application/json
 POST http://localhost:8080/api/symmetric/decrypt
 Content-Type: application/json
 
-"PASTE_AQUI_O_TEXTO_CRIPTOGRAFADO"
+O32Fma41FCNZt4qlu61WoiPg1Gax7qyFeogtrIF4vDE=
